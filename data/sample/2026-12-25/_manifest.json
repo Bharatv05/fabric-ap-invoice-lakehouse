@@ -1,0 +1,158 @@
+{
+  "run_date": "2026-12-25",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 43,
+    "purchase_orders": 41,
+    "grn": 37,
+    "invoices": 74,
+    "invoice_status_updates": 45
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0024",
+      "field": "payment_terms_days",
+      "old": 45,
+      "new": 15
+    },
+    {
+      "vendor_id": "V0010",
+      "field": "email",
+      "old": "accounts@pandyatechnologies.example",
+      "new": "finance@pandyatechnologies.example"
+    },
+    {
+      "vendor_id": "V0041",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Parsa Supplies Pvt Ltd"
+    },
+    {
+      "vendor_id": "V0042",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Mohanty Enterprises Pvt Ltd"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261225-0001",
+      "po_amount": 560775.36,
+      "invoice_amount": 681377.28
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261225-0008",
+      "ordered": 47,
+      "received": 38
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261225-0008",
+      "po_amount": 539708.05,
+      "invoice_amount": 598267.77
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261225-0010",
+      "ordered": 35,
+      "received": 24
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261225-0018",
+      "po_amount": 918479.79,
+      "invoice_amount": 975621.3
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261225-0034",
+      "ordered": 2,
+      "received": 1
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261225-0038",
+      "ordered": 30,
+      "received": 22
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0014"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0028"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0021"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261225-0034"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261225-0018"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261225-0026"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261225-0005"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261225-0002"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261225-0010"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261223-0111"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261223-0267"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261223-0270"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261223-0132"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261223-0214"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261225-0029"
+    }
+  ]
+}
