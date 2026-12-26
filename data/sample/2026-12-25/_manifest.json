@@ -4,9 +4,9 @@
   "row_counts": {
     "vendors": 43,
     "purchase_orders": 41,
-    "grn": 37,
-    "invoices": 74,
-    "invoice_status_updates": 45
+    "grn": 31,
+    "invoices": 81,
+    "invoice_status_updates": 53
   },
   "vendor_changes": [
     {
@@ -36,123 +36,153 @@
   ],
   "business_exceptions": [
     {
-      "type": "price_variance",
-      "po_number": "PO-20261225-0001",
-      "po_amount": 560775.36,
-      "invoice_amount": 681377.28
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261225-0001"
     },
     {
       "type": "short_delivery",
-      "po_number": "PO-20261225-0008",
-      "ordered": 47,
-      "received": 38
+      "po_number": "PO-20261225-0013",
+      "ordered": 36,
+      "received": 34
+    },
+    {
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261225-0016"
     },
     {
       "type": "price_variance",
-      "po_number": "PO-20261225-0008",
-      "po_amount": 539708.05,
-      "invoice_amount": 598267.77
+      "po_number": "PO-20261225-0016",
+      "po_amount": 97379.1,
+      "invoice_amount": 106135.07
     },
     {
       "type": "short_delivery",
-      "po_number": "PO-20261225-0010",
-      "ordered": 35,
-      "received": 24
+      "po_number": "PO-20261225-0021",
+      "ordered": 49,
+      "received": 37
     },
     {
       "type": "price_variance",
-      "po_number": "PO-20261225-0018",
-      "po_amount": 918479.79,
-      "invoice_amount": 975621.3
+      "po_number": "PO-20261225-0025",
+      "po_amount": 3055.0,
+      "invoice_amount": 3286.3
     },
     {
-      "type": "short_delivery",
+      "type": "price_variance",
       "po_number": "PO-20261225-0034",
-      "ordered": 2,
-      "received": 1
+      "po_amount": 560.28,
+      "invoice_amount": 644.2
     },
     {
-      "type": "short_delivery",
-      "po_number": "PO-20261225-0038",
-      "ordered": 30,
-      "received": 22
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261225-0039"
     }
   ],
   "data_quality_issues": [
     {
       "file": "vendors",
       "issue": "duplicate_row",
-      "key": "V0014"
+      "key": "V0018"
     },
     {
       "file": "vendors",
       "issue": "missing_gstin",
-      "key": "V0028"
+      "key": "V0003"
     },
     {
       "file": "vendors",
       "issue": "bad_gstin",
-      "key": "V0021"
+      "key": "V0032"
     },
     {
       "file": "purchase_orders",
       "issue": "duplicate_row",
-      "key": "PO-20261225-0034"
+      "key": "PO-20261225-0006"
     },
     {
       "file": "purchase_orders",
       "issue": "missing_vendor_id",
-      "key": "PO-20261225-0018"
+      "key": "PO-20261225-0026"
     },
     {
       "file": "purchase_orders",
       "issue": "zero_quantity",
-      "key": "PO-20261225-0026"
+      "key": "PO-20261225-0018"
     },
     {
       "file": "grn",
       "issue": "duplicate_row",
-      "key": "GRN-20261225-0005"
+      "key": "GRN-20261225-0003"
     },
     {
       "file": "grn",
       "issue": "orphan_po_number",
-      "key": "GRN-20261225-0002"
+      "key": "GRN-20261225-0020"
     },
     {
       "file": "grn",
       "issue": "missing_qty_received",
-      "key": "GRN-20261225-0010"
+      "key": "GRN-20261225-0021"
     },
     {
       "file": "invoices",
       "issue": "duplicate_row",
-      "key": "INV-20261223-0111"
+      "key": "INV-20261223-0031"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261223-0285"
     },
     {
       "file": "invoices",
       "issue": "bad_invoice_date",
-      "key": "INV-20261223-0267"
+      "key": "INV-20261223-0236"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261225-0029"
     },
     {
       "file": "invoices",
       "issue": "missing_due_date",
-      "key": "INV-20261223-0270"
+      "key": "INV-20261223-0252"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261224-0010"
     },
     {
       "file": "invoices",
       "issue": "due_before_invoice",
-      "key": "INV-20261223-0132"
+      "key": "INV-20261223-0175"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261223-0045"
     },
     {
       "file": "invoices",
       "issue": "orphan_po_number",
-      "key": "INV-20261223-0214"
+      "key": "INV-20261223-0159"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261225-0025"
     },
     {
       "file": "invoices",
       "issue": "negative_amount",
-      "key": "INV-20261225-0029"
+      "key": "INV-20261225-0013"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261223-0101"
     }
   ]
 }

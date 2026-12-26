@@ -1,0 +1,156 @@
+{
+  "run_date": "2026-12-26",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 44,
+    "purchase_orders": 41,
+    "grn": 35,
+    "invoices": 79,
+    "invoice_status_updates": 47
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0029",
+      "field": "payment_terms_days",
+      "old": 45,
+      "new": 60
+    },
+    {
+      "vendor_id": "V0012",
+      "field": "city",
+      "old": "Bhind",
+      "new": "Haldia"
+    },
+    {
+      "vendor_id": "V0043",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Khare Enterprises Pvt Ltd"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261226-0002"
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261226-0017",
+      "ordered": 6,
+      "received": 4
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261226-0021",
+      "ordered": 23,
+      "received": 16
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0002"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0005"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0016"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261226-0006"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261226-0008"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261226-0035"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261226-0007"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261226-0040"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261226-0039"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261226-0015"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261226-0035"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261223-0124"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261226-0028"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261226-0010"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261223-0212"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261226-0007"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261226-0023"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261226-0001"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261223-0075"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261223-0131"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261225-0035"
+    }
+  ]
+}

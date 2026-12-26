@@ -1,0 +1,45 @@
+vendor_id,vendor_name,gstin,city,payment_terms_days,email,updated_at
+V0001,Korpal Enterprises Pvt Ltd,27ZZXCA3627A1ZS,Buxar,45,accounts@korpalenterprises.example,2026-12-23
+V0002,Butala Enterprises Pvt Ltd,09ZZXCX7106Y1Z8,Khora ,60,accounts@butalaenterprises.example,2026-12-23
+V0003,Deo Traders Pvt Ltd,33ZZXCD8227Y1ZK,Siwan,15,accounts@deotraders.example,2026-12-23
+V0004,Comar Traders Pvt Ltd,24ZZXCJ6779R1ZT,Jamshedpur,30,accounts@comartraders.example,2026-12-23
+V0005,Chawla Enterprises Pvt Ltd,,Haridwar,15,accounts@chawlaenterprises.example,2026-12-23
+V0006,Guha Enterprises Pvt Ltd,27ZZXCY7956H1ZO,Hindupur,45,accounts@guhaenterprises.example,2026-12-23
+V0007,Om Technologies Pvt Ltd,33ZZXCG2365J1ZB,Secunderabad,60,accounts@omtechnologies.example,2026-12-23
+V0008,Narang Industries Pvt Ltd,09ZZXCK3914D1ZW,Noida,60,accounts@narangindustries.example,2026-12-23
+V0009,Dua Traders Pvt Ltd,09ZZXCD5295H1ZQ,Aurangabad,45,accounts@duatraders.example,2026-12-24
+V0010,Pandya Technologies Pvt Ltd,36ZZXCU3819P1ZM,Khora ,45,finance@pandyatechnologies.example,2026-12-25
+V0011,Sane Supplies Pvt Ltd,29ZZXCZ3784I1ZB,Unnao,60,accounts@sanesupplies.example,2026-12-23
+V0012,Gupta Traders Pvt Ltd,29ZZXCW4932N1ZV,Haldia,60,accounts@guptatraders.example,2026-12-26
+V0013,Sule Industries Pvt Ltd,27ZZXCI2523T1ZW,Nanded,15,accounts@suleindustries.example,2026-12-23
+V0014,Nazareth Traders Pvt Ltd,07ZZXCK7517S1ZA,Tezpur,15,accounts@nazarethtraders.example,2026-12-23
+V0015,Saraf Traders Pvt Ltd,24ZZXCB3678S1ZP,Navi Mumbai,30,accounts@saraftraders.example,2026-12-24
+V0016,Anand Traders Pvt Ltd,27ZZXCG8822S,Kollam,60,accounts@anandtraders.example,2026-12-23
+V0017,Raju Technologies Pvt Ltd,33ZZXCE6254N1Z8,Bidhannagar,60,accounts@rajutechnologies.example,2026-12-23
+V0018,Kanda Supplies Pvt Ltd,33ZZXCI0840Z1ZI,Solapur,30,accounts@kandasupplies.example,2026-12-23
+V0019,Samra Industries Pvt Ltd,27ZZXCU9459R1ZR,Panipat,45,accounts@samraindustries.example,2026-12-23
+V0020,Gera Supplies Pvt Ltd,33ZZXCS0542U1ZI,Meerut,15,accounts@gerasupplies.example,2026-12-23
+V0021,Hayre Technologies Pvt Ltd,24ZZXCH9303M1Z5,Berhampore,30,accounts@hayretechnologies.example,2026-12-23
+V0022,Pal Industries Pvt Ltd,29ZZXCG3929P1ZN,Ahmedabad,60,accounts@palindustries.example,2026-12-23
+V0023,Majumdar Traders Pvt Ltd,27ZZXCW0531S1ZK,Bikaner,15,accounts@majumdartraders.example,2026-12-23
+V0024,Dhingra Industries Pvt Ltd,36ZZXCH6114U1Z1,Singrauli,15,accounts@dhingraindustries.example,2026-12-25
+V0025,Kale Supplies Pvt Ltd,33ZZXCK7297S1ZM,Sambalpur,15,accounts@kalesupplies.example,2026-12-23
+V0026,Dubey Industries Pvt Ltd,09ZZXCR6268W1Z1,Gandhinagar,15,accounts@dubeyindustries.example,2026-12-23
+V0027,Edwin Traders Pvt Ltd,09ZZXCC6822D1ZP,Madhyamgram,15,accounts@edwintraders.example,2026-12-23
+V0028,Issac Supplies Pvt Ltd,07ZZXCH3614E1Z2,Buxar,60,accounts@issacsupplies.example,2026-12-23
+V0029,Jaggi Traders Pvt Ltd,27ZZXCK0769D1ZP,Mira-Bhayandar,60,accounts@jaggitraders.example,2026-12-26
+V0030,Yadav Industries Pvt Ltd,36ZZXCA2192V1Z3,Gwalior,15,accounts@yadavindustries.example,2026-12-23
+V0031,Wagle Technologies Pvt Ltd,36ZZXCO0912V1ZY,Bharatpur,45,accounts@wagletechnologies.example,2026-12-23
+V0032,Narayan Supplies Pvt Ltd,27ZZXCF9360Z1ZK,Aurangabad,15,accounts@narayansupplies.example,2026-12-23
+V0033,Kumer Supplies Pvt Ltd,27ZZXCR6035S1Z8,Tiruvottiyur,30,accounts@kumersupplies.example,2026-12-23
+V0034,Puri Enterprises Pvt Ltd,29ZZXCK0859T1ZM,Hindupur,30,accounts@purienterprises.example,2026-12-23
+V0035,Bhatt Enterprises Pvt Ltd,33ZZXCJ5838D1ZF,Kochi,45,accounts@bhattenterprises.example,2026-12-23
+V0036,Maharaj Industries Pvt Ltd,07ZZXCY5940A1Z2,Eluru,30,accounts@maharajindustries.example,2026-12-23
+V0037,Chad Technologies Pvt Ltd,07ZZXCC8708W1ZA,Dewas,15,accounts@chadtechnologies.example,2026-12-23
+V0038,Din Industries Pvt Ltd,33ZZXCS1498S1ZQ,Ghaziabad,15,accounts@dinindustries.example,2026-12-23
+V0039,Kadakia Industries Pvt Ltd,24ZZXCM4506C1ZQ,Lucknow,60,accounts@kadakiaindustries.example,2026-12-23
+V0040,Bhasin Technologies Pvt Ltd,33ZZXCG8020C1ZK,Ghaziabad,60,accounts@bhasintechnologies.example,2026-12-23
+V0041,Parsa Supplies Pvt Ltd,27ZZXCK2378S1ZW,Thiruvananthapuram,15,accounts@parsasupplies.example,2026-12-25
+V0042,Mohanty Enterprises Pvt Ltd,24ZZXCZ7121X1ZB,Bareilly,30,accounts@mohantyenterprises.example,2026-12-25
+V0043,Khare Enterprises Pvt Ltd,29ZZXCH4917O1ZK,Gwalior,15,accounts@khareenterprises.example,2026-12-26
+V0002,Butala Enterprises Pvt Ltd,09ZZXCX7106Y1Z8,Khora ,60,accounts@butalaenterprises.example,2026-12-23

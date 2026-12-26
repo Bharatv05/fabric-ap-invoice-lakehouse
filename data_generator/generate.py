@@ -40,10 +40,11 @@ OPEN_STATUSES = ("PENDING_APPROVAL", "APPROVED")
 VENDOR_FIELDS = ["vendor_id", "vendor_name", "gstin", "city",
                  "payment_terms_days", "email", "updated_at"]
 PO_FIELDS = ["po_number", "vendor_id", "po_date", "item", "quantity",
-             "unit_price", "po_amount", "currency"]
+             "unit_price", "po_amount", "currency", "cost_centre"]
 GRN_FIELDS = ["grn_id", "po_number", "grn_date", "qty_received"]
 INVOICE_FIELDS = ["invoice_id", "po_number", "vendor_id", "invoice_date", "due_date",
                   "qty_billed", "amount", "currency", "status", "payment_date", "updated_at"]
+COST_CENTRE = ["CC-IT", "CC-OPS", "CC-FIN", "CC-HR"]
 
 
 # ---------------------------------------------------------------- state
@@ -171,7 +172,7 @@ def make_transactions(state, rng, run_date, n_pos, window, exceptions):
         po_date = run_date - timedelta(days=rng.randint(*window))
         po = {"po_number": f"PO-{stamp}-{i:04d}", "vendor_id": vendor["vendor_id"],
               "po_date": po_date.isoformat(), "item": item, "quantity": qty,
-              "unit_price": price, "po_amount": round(qty * price, 2), "currency": "INR"}
+              "unit_price": price, "po_amount": round(qty * price, 2), "currency": "INR", "cost_centre":rng.choice(COST_CENTRE)}
         pos.append(po)
 
         grn_date = po_date + timedelta(days=rng.randint(2, 10))
