@@ -1,0 +1,146 @@
+{
+  "run_date": "2026-12-28",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 45,
+    "purchase_orders": 41,
+    "grn": 34,
+    "invoices": 60,
+    "invoice_status_updates": 30
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0029",
+      "field": "email",
+      "old": "accounts@jaggitraders.example",
+      "new": "billing@jaggitraders.example"
+    },
+    {
+      "vendor_id": "V0018",
+      "field": "city",
+      "old": "Solapur",
+      "new": "Pali"
+    },
+    {
+      "vendor_id": "V0044",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Chaudhary Enterprises Pvt Ltd"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261228-0003",
+      "ordered": 47,
+      "received": 32
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261228-0004",
+      "ordered": 22,
+      "received": 21
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261228-0008",
+      "po_amount": 62374.34,
+      "invoice_amount": 76814.84
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261228-0012",
+      "ordered": 28,
+      "received": 23
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261228-0036",
+      "po_amount": 182156.25,
+      "invoice_amount": 218415.61
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261228-0040",
+      "ordered": 38,
+      "received": 37
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0006"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0023"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0001"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261228-0025"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261228-0010"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261228-0017"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261228-0013"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261228-0010"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261228-0025"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261228-0034"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261228-0009"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261227-0023"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261228-0006"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261226-0017"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261228-0030"
+    }
+  ]
+}

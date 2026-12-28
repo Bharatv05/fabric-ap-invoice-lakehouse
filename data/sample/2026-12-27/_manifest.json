@@ -1,0 +1,156 @@
+{
+  "run_date": "2026-12-27",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 44,
+    "purchase_orders": 41,
+    "grn": 33,
+    "invoices": 71,
+    "invoice_status_updates": 41
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0027",
+      "field": "payment_terms_days",
+      "old": 15,
+      "new": 45
+    },
+    {
+      "vendor_id": "V0037",
+      "field": "city",
+      "old": "Dewas",
+      "new": "Kavali"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0002",
+      "ordered": 38,
+      "received": 30
+    },
+    {
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261227-0003"
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0005",
+      "ordered": 25,
+      "received": 19
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0012",
+      "ordered": 35,
+      "received": 34
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0013",
+      "ordered": 29,
+      "received": 24
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261227-0023",
+      "po_amount": 18356.04,
+      "invoice_amount": 21726.33
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0025",
+      "ordered": 2,
+      "received": 1
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0028",
+      "ordered": 26,
+      "received": 22
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261227-0040",
+      "ordered": 10,
+      "received": 9
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0005"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0019"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0026"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261227-0035"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261227-0029"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261227-0008"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261227-0030"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261227-0031"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261227-0038"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261227-0031"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261227-0004"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261227-0023"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261224-0002"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261227-0040"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261226-0021"
+    }
+  ]
+}

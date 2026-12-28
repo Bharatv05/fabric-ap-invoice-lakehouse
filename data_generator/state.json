@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-26",
-  "next_vendor_no": 44,
+  "last_run_date": "2026-12-28",
+  "next_vendor_no": 45,
   "vendors": {
     "V0001": {
       "vendor_id": "V0001",
@@ -159,10 +159,10 @@
       "vendor_id": "V0018",
       "vendor_name": "Kanda Supplies Pvt Ltd",
       "gstin": "33ZZXCI0840Z1ZI",
-      "city": "Solapur",
+      "city": "Pali",
       "payment_terms_days": 30,
       "email": "accounts@kandasupplies.example",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-28"
     },
     "V0019": {
       "vendor_id": "V0019",
@@ -241,9 +241,9 @@
       "vendor_name": "Edwin Traders Pvt Ltd",
       "gstin": "09ZZXCC6822D1ZP",
       "city": "Madhyamgram",
-      "payment_terms_days": 15,
+      "payment_terms_days": 45,
       "email": "accounts@edwintraders.example",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-27"
     },
     "V0028": {
       "vendor_id": "V0028",
@@ -260,8 +260,8 @@
       "gstin": "27ZZXCK0769D1ZP",
       "city": "Mira-Bhayandar",
       "payment_terms_days": 60,
-      "email": "accounts@jaggitraders.example",
-      "updated_at": "2026-12-26"
+      "email": "billing@jaggitraders.example",
+      "updated_at": "2026-12-28"
     },
     "V0030": {
       "vendor_id": "V0030",
@@ -330,10 +330,10 @@
       "vendor_id": "V0037",
       "vendor_name": "Chad Technologies Pvt Ltd",
       "gstin": "07ZZXCC8708W1ZA",
-      "city": "Dewas",
+      "city": "Kavali",
       "payment_terms_days": 15,
       "email": "accounts@chadtechnologies.example",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-27"
     },
     "V0038": {
       "vendor_id": "V0038",
@@ -388,22 +388,18 @@
       "payment_terms_days": 15,
       "email": "accounts@khareenterprises.example",
       "updated_at": "2026-12-26"
+    },
+    "V0044": {
+      "vendor_id": "V0044",
+      "vendor_name": "Chaudhary Enterprises Pvt Ltd",
+      "gstin": "36ZZXCJ0693K1ZO",
+      "city": "Darbhanga",
+      "payment_terms_days": 15,
+      "email": "accounts@chaudharyenterprises.example",
+      "updated_at": "2026-12-28"
     }
   },
   "open_invoices": {
-    "INV-20261223-0002": {
-      "invoice_id": "INV-20261223-0002",
-      "po_number": "PO-20261223-0002",
-      "vendor_id": "V0024",
-      "invoice_date": "2026-11-19",
-      "due_date": "2027-01-03",
-      "qty_billed": 18,
-      "amount": 61710.48,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
     "INV-20261223-0011": {
       "invoice_id": "INV-20261223-0011",
       "po_number": "PO-20261223-0011",
@@ -469,32 +465,6 @@
       "payment_date": null,
       "updated_at": "2026-12-24"
     },
-    "INV-20261223-0029": {
-      "invoice_id": "INV-20261223-0029",
-      "po_number": "PO-20261223-0029",
-      "vendor_id": "V0002",
-      "invoice_date": "2026-11-09",
-      "due_date": "2027-01-08",
-      "qty_billed": 14,
-      "amount": 834574.55,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0049": {
-      "invoice_id": "INV-20261223-0049",
-      "po_number": "PO-20261223-0049",
-      "vendor_id": "V0005",
-      "invoice_date": "2026-12-03",
-      "due_date": "2026-12-18",
-      "qty_billed": 40,
-      "amount": 731609.6,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
     "INV-20261223-0051": {
       "invoice_id": "INV-20261223-0051",
       "po_number": "PO-20261223-0051",
@@ -547,32 +517,6 @@
       "payment_date": null,
       "updated_at": "2026-12-24"
     },
-    "INV-20261223-0065": {
-      "invoice_id": "INV-20261223-0065",
-      "po_number": "PO-20261223-0065",
-      "vendor_id": "V0034",
-      "invoice_date": "2026-12-06",
-      "due_date": "2027-01-05",
-      "qty_billed": 21,
-      "amount": 1062761.49,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-24"
-    },
-    "INV-20261223-0073": {
-      "invoice_id": "INV-20261223-0073",
-      "po_number": "PO-20261223-0073",
-      "vendor_id": "V0037",
-      "invoice_date": "2026-11-09",
-      "due_date": "2026-11-24",
-      "qty_billed": 47,
-      "amount": 4574346.91,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
     "INV-20261223-0084": {
       "invoice_id": "INV-20261223-0084",
       "po_number": "PO-20261223-0084",
@@ -585,32 +529,6 @@
       "status": "APPROVED",
       "payment_date": null,
       "updated_at": "2026-12-25"
-    },
-    "INV-20261223-0089": {
-      "invoice_id": "INV-20261223-0089",
-      "po_number": "PO-20261223-0089",
-      "vendor_id": "V0036",
-      "invoice_date": "2026-12-06",
-      "due_date": "2027-01-05",
-      "qty_billed": 24,
-      "amount": 1224440.88,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-24"
-    },
-    "INV-20261223-0106": {
-      "invoice_id": "INV-20261223-0106",
-      "po_number": "PO-20261223-0106",
-      "vendor_id": "V0002",
-      "invoice_date": "2026-11-16",
-      "due_date": "2027-01-15",
-      "qty_billed": 26,
-      "amount": 3832.92,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
     },
     "INV-20261223-0109": {
       "invoice_id": "INV-20261223-0109",
@@ -638,19 +556,6 @@
       "payment_date": null,
       "updated_at": "2026-12-26"
     },
-    "INV-20261223-0121": {
-      "invoice_id": "INV-20261223-0121",
-      "po_number": "PO-20261223-0121",
-      "vendor_id": "V0015",
-      "invoice_date": "2026-10-24",
-      "due_date": "2026-12-08",
-      "qty_billed": 48,
-      "amount": 600431.52,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
     "INV-20261223-0136": {
       "invoice_id": "INV-20261223-0136",
       "po_number": "PO-20261223-0136",
@@ -659,19 +564,6 @@
       "due_date": "2026-11-30",
       "qty_billed": 5,
       "amount": 1527.3,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0142": {
-      "invoice_id": "INV-20261223-0142",
-      "po_number": "PO-20261223-0142",
-      "vendor_id": "V0017",
-      "invoice_date": "2026-09-14",
-      "due_date": "2026-11-13",
-      "qty_billed": 50,
-      "amount": 377493.0,
       "currency": "INR",
       "status": "APPROVED",
       "payment_date": null,
@@ -716,19 +608,6 @@
       "payment_date": null,
       "updated_at": "2026-12-23"
     },
-    "INV-20261223-0153": {
-      "invoice_id": "INV-20261223-0153",
-      "po_number": "PO-20261223-0153",
-      "vendor_id": "V0003",
-      "invoice_date": "2026-09-27",
-      "due_date": "2026-10-12",
-      "qty_billed": 25,
-      "amount": 283593.0,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-24"
-    },
     "INV-20261223-0161": {
       "invoice_id": "INV-20261223-0161",
       "po_number": "PO-20261223-0161",
@@ -738,9 +617,9 @@
       "qty_billed": 17,
       "amount": 1726412.39,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-28"
     },
     "INV-20261223-0163": {
       "invoice_id": "INV-20261223-0163",
@@ -754,32 +633,6 @@
       "status": "PENDING_APPROVAL",
       "payment_date": null,
       "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0170": {
-      "invoice_id": "INV-20261223-0170",
-      "po_number": "PO-20261223-0170",
-      "vendor_id": "V0010",
-      "invoice_date": "2026-12-12",
-      "due_date": "2027-01-26",
-      "qty_billed": 36,
-      "amount": 3576385.08,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0175": {
-      "invoice_id": "INV-20261223-0175",
-      "po_number": "PO-20261223-0175",
-      "vendor_id": "V0009",
-      "invoice_date": "2026-12-16",
-      "due_date": "2027-02-14",
-      "qty_billed": 12,
-      "amount": 207109.2,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
     },
     "INV-20261223-0198": {
       "invoice_id": "INV-20261223-0198",
@@ -807,32 +660,6 @@
       "payment_date": null,
       "updated_at": "2026-12-23"
     },
-    "INV-20261223-0207": {
-      "invoice_id": "INV-20261223-0207",
-      "po_number": "PO-20261223-0207",
-      "vendor_id": "V0015",
-      "invoice_date": "2026-09-19",
-      "due_date": "2026-11-03",
-      "qty_billed": 32,
-      "amount": 8766.08,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0208": {
-      "invoice_id": "INV-20261223-0208",
-      "po_number": "PO-20261223-0208",
-      "vendor_id": "V0021",
-      "invoice_date": "2026-12-10",
-      "due_date": "2027-01-09",
-      "qty_billed": 30,
-      "amount": 4442.7,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
     "INV-20261223-0219": {
       "invoice_id": "INV-20261223-0219",
       "po_number": "PO-20261223-0219",
@@ -859,19 +686,6 @@
       "payment_date": null,
       "updated_at": "2026-12-23"
     },
-    "INV-20261223-0236": {
-      "invoice_id": "INV-20261223-0236",
-      "po_number": "PO-20261223-0236",
-      "vendor_id": "V0035",
-      "invoice_date": "2026-12-19",
-      "due_date": "2027-02-02",
-      "qty_billed": 14,
-      "amount": 2241.12,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
     "INV-20261223-0240": {
       "invoice_id": "INV-20261223-0240",
       "po_number": "PO-20261223-0240",
@@ -885,58 +699,6 @@
       "payment_date": null,
       "updated_at": "2026-12-23"
     },
-    "INV-20261223-0257": {
-      "invoice_id": "INV-20261223-0257",
-      "po_number": "PO-20261223-0257",
-      "vendor_id": "V0010",
-      "invoice_date": "2026-11-13",
-      "due_date": "2026-12-28",
-      "qty_billed": 25,
-      "amount": 2515472.25,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0263": {
-      "invoice_id": "INV-20261223-0263",
-      "po_number": "PO-20261223-0263",
-      "vendor_id": "V0016",
-      "invoice_date": "2026-11-28",
-      "due_date": "2027-01-27",
-      "qty_billed": 33,
-      "amount": 425006.01,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0264": {
-      "invoice_id": "INV-20261223-0264",
-      "po_number": "PO-20261223-0264",
-      "vendor_id": "V0011",
-      "invoice_date": "2026-11-22",
-      "due_date": "2027-01-21",
-      "qty_billed": 8,
-      "amount": 2166.64,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
-    },
-    "INV-20261223-0266": {
-      "invoice_id": "INV-20261223-0266",
-      "po_number": "PO-20261223-0266",
-      "vendor_id": "V0025",
-      "invoice_date": "2026-11-19",
-      "due_date": "2026-12-04",
-      "qty_billed": 46,
-      "amount": 2353571.14,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-24"
-    },
     "INV-20261223-0270": {
       "invoice_id": "INV-20261223-0270",
       "po_number": "PO-20261223-0270",
@@ -949,19 +711,6 @@
       "status": "APPROVED",
       "payment_date": null,
       "updated_at": "2026-12-24"
-    },
-    "INV-20261223-0284": {
-      "invoice_id": "INV-20261223-0284",
-      "po_number": "PO-20261223-0284",
-      "vendor_id": "V0037",
-      "invoice_date": "2026-09-18",
-      "due_date": "2026-10-03",
-      "qty_billed": 21,
-      "amount": 274419.6,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-23"
     },
     "INV-20261223-0288": {
       "invoice_id": "INV-20261223-0288",
@@ -998,9 +747,9 @@
       "qty_billed": 25,
       "amount": 2415964.25,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-27"
     },
     "INV-20261224-0005": {
       "invoice_id": "INV-20261224-0005",
@@ -1012,19 +761,6 @@
       "amount": 311880.6,
       "currency": "INR",
       "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-24"
-    },
-    "INV-20261224-0006": {
-      "invoice_id": "INV-20261224-0006",
-      "po_number": "PO-20261224-0006",
-      "vendor_id": "V0025",
-      "invoice_date": "2026-12-19",
-      "due_date": "2027-01-03",
-      "qty_billed": 2,
-      "amount": 38116.26,
-      "currency": "INR",
-      "status": "APPROVED",
       "payment_date": null,
       "updated_at": "2026-12-24"
     },
@@ -1093,32 +829,6 @@
       "payment_date": null,
       "updated_at": "2026-12-24"
     },
-    "INV-20261224-0021": {
-      "invoice_id": "INV-20261224-0021",
-      "po_number": "PO-20261224-0021",
-      "vendor_id": "V0008",
-      "invoice_date": "2026-12-19",
-      "due_date": "2027-02-17",
-      "qty_billed": 19,
-      "amount": 1007531.24,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261224-0024": {
-      "invoice_id": "INV-20261224-0024",
-      "po_number": "PO-20261224-0024",
-      "vendor_id": "V0036",
-      "invoice_date": "2026-12-17",
-      "due_date": "2027-01-16",
-      "qty_billed": 42,
-      "amount": 4220399.82,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
     "INV-20261224-0025": {
       "invoice_id": "INV-20261224-0025",
       "po_number": "PO-20261224-0025",
@@ -1145,32 +855,6 @@
       "payment_date": null,
       "updated_at": "2026-12-25"
     },
-    "INV-20261224-0027": {
-      "invoice_id": "INV-20261224-0027",
-      "po_number": "PO-20261224-0027",
-      "vendor_id": "V0025",
-      "invoice_date": "2026-12-23",
-      "due_date": "2027-01-07",
-      "qty_billed": 7,
-      "amount": 20197.1,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261224-0030": {
-      "invoice_id": "INV-20261224-0030",
-      "po_number": "PO-20261224-0030",
-      "vendor_id": "V0005",
-      "invoice_date": "2026-12-09",
-      "due_date": "2026-12-24",
-      "qty_billed": 12,
-      "amount": 83589.72,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
     "INV-20261224-0033": {
       "invoice_id": "INV-20261224-0033",
       "po_number": "PO-20261224-0033",
@@ -1184,19 +868,6 @@
       "payment_date": null,
       "updated_at": "2026-12-25"
     },
-    "INV-20261224-0040": {
-      "invoice_id": "INV-20261224-0040",
-      "po_number": "PO-20261224-0040",
-      "vendor_id": "V0034",
-      "invoice_date": "2026-12-09",
-      "due_date": "2027-01-08",
-      "qty_billed": 39,
-      "amount": 2307482.58,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-24"
-    },
     "INV-20261225-0002": {
       "invoice_id": "INV-20261225-0002",
       "po_number": "PO-20261225-0002",
@@ -1207,71 +878,6 @@
       "amount": 94583.79,
       "currency": "INR",
       "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0003": {
-      "invoice_id": "INV-20261225-0003",
-      "po_number": "PO-20261225-0003",
-      "vendor_id": "V0004",
-      "invoice_date": "2026-12-17",
-      "due_date": "2027-01-16",
-      "qty_billed": 26,
-      "amount": 213968.3,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0004": {
-      "invoice_id": "INV-20261225-0004",
-      "po_number": "PO-20261225-0004",
-      "vendor_id": "V0002",
-      "invoice_date": "2026-12-22",
-      "due_date": "2027-02-20",
-      "qty_billed": 44,
-      "amount": 149750.04,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0012": {
-      "invoice_id": "INV-20261225-0012",
-      "po_number": "PO-20261225-0012",
-      "vendor_id": "V0005",
-      "invoice_date": "2026-12-11",
-      "due_date": "2026-12-26",
-      "qty_billed": 28,
-      "amount": 376423.6,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0013": {
-      "invoice_id": "INV-20261225-0013",
-      "po_number": "PO-20261225-0013",
-      "vendor_id": "V0024",
-      "invoice_date": "2026-12-17",
-      "due_date": "2027-01-01",
-      "qty_billed": 36,
-      "amount": 9331.56,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0014": {
-      "invoice_id": "INV-20261225-0014",
-      "po_number": "PO-20261225-0014",
-      "vendor_id": "V0016",
-      "invoice_date": "2026-12-15",
-      "due_date": "2027-02-13",
-      "qty_billed": 41,
-      "amount": 6720.31,
-      "currency": "INR",
-      "status": "APPROVED",
       "payment_date": null,
       "updated_at": "2026-12-25"
     },
@@ -1301,19 +907,6 @@
       "payment_date": null,
       "updated_at": "2026-12-25"
     },
-    "INV-20261225-0017": {
-      "invoice_id": "INV-20261225-0017",
-      "po_number": "PO-20261225-0017",
-      "vendor_id": "V0038",
-      "invoice_date": "2026-12-24",
-      "due_date": "2027-01-08",
-      "qty_billed": 9,
-      "amount": 148548.24,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
     "INV-20261225-0020": {
       "invoice_id": "INV-20261225-0020",
       "po_number": "PO-20261225-0020",
@@ -1323,22 +916,9 @@
       "qty_billed": 43,
       "amount": 843151.74,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0021": {
-      "invoice_id": "INV-20261225-0021",
-      "po_number": "PO-20261225-0021",
-      "vendor_id": "V0022",
-      "invoice_date": "2026-12-15",
-      "due_date": "2027-02-13",
-      "qty_billed": 49,
-      "amount": 7630.28,
-      "currency": "INR",
       "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261225-0023": {
       "invoice_id": "INV-20261225-0023",
@@ -1353,19 +933,6 @@
       "payment_date": null,
       "updated_at": "2026-12-25"
     },
-    "INV-20261225-0024": {
-      "invoice_id": "INV-20261225-0024",
-      "po_number": "PO-20261225-0024",
-      "vendor_id": "V0036",
-      "invoice_date": "2026-12-22",
-      "due_date": "2027-01-21",
-      "qty_billed": 35,
-      "amount": 447171.55,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
     "INV-20261225-0025": {
       "invoice_id": "INV-20261225-0025",
       "po_number": "PO-20261225-0025",
@@ -1375,22 +942,9 @@
       "qty_billed": 10,
       "amount": 3286.3,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0027": {
-      "invoice_id": "INV-20261225-0027",
-      "po_number": "PO-20261225-0027",
-      "vendor_id": "V0003",
-      "invoice_date": "2026-12-19",
-      "due_date": "2027-01-03",
-      "qty_billed": 38,
-      "amount": 494746.7,
-      "currency": "INR",
       "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261225-0029": {
       "invoice_id": "INV-20261225-0029",
@@ -1401,9 +955,9 @@
       "qty_billed": 50,
       "amount": 860327.5,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-25"
+      "updated_at": "2026-12-27"
     },
     "INV-20261225-0030": {
       "invoice_id": "INV-20261225-0030",
@@ -1414,22 +968,9 @@
       "qty_billed": 45,
       "amount": 600361.65,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
-    "INV-20261225-0034": {
-      "invoice_id": "INV-20261225-0034",
-      "po_number": "PO-20261225-0034",
-      "vendor_id": "V0018",
-      "invoice_date": "2026-12-22",
-      "due_date": "2027-01-21",
-      "qty_billed": 2,
-      "amount": 644.2,
-      "currency": "INR",
       "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-28"
     },
     "INV-20261225-0037": {
       "invoice_id": "INV-20261225-0037",
@@ -1457,19 +998,6 @@
       "payment_date": null,
       "updated_at": "2026-12-25"
     },
-    "INV-20261225-0039": {
-      "invoice_id": "INV-20261225-0039",
-      "po_number": "PO-20261225-0039",
-      "vendor_id": "V0041",
-      "invoice_date": "2026-12-14",
-      "due_date": "2026-12-29",
-      "qty_billed": 4,
-      "amount": 1137.04,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-25"
-    },
     "INV-20261226-0001": {
       "invoice_id": "INV-20261226-0001",
       "po_number": "PO-20261226-0001",
@@ -1479,22 +1007,9 @@
       "qty_billed": 24,
       "amount": 1210146.0,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
-    "INV-20261226-0002": {
-      "invoice_id": "INV-20261226-0002",
-      "po_number": "PO-20261226-0002",
-      "vendor_id": "V0016",
-      "invoice_date": "2026-12-19",
-      "due_date": "2027-02-17",
-      "qty_billed": 46,
-      "amount": 4322798.02,
-      "currency": "INR",
       "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261226-0003": {
       "invoice_id": "INV-20261226-0003",
@@ -1535,19 +1050,6 @@
       "payment_date": null,
       "updated_at": "2026-12-26"
     },
-    "INV-20261226-0006": {
-      "invoice_id": "INV-20261226-0006",
-      "po_number": "PO-20261226-0006",
-      "vendor_id": "V0009",
-      "invoice_date": "2026-12-14",
-      "due_date": "2027-01-28",
-      "qty_billed": 40,
-      "amount": 327393.2,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
     "INV-20261226-0007": {
       "invoice_id": "INV-20261226-0007",
       "po_number": "PO-20261226-0007",
@@ -1557,22 +1059,9 @@
       "qty_billed": 40,
       "amount": 5625.2,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
-    "INV-20261226-0008": {
-      "invoice_id": "INV-20261226-0008",
-      "po_number": "PO-20261226-0008",
-      "vendor_id": "V0032",
-      "invoice_date": "2026-12-26",
-      "due_date": "2027-01-10",
-      "qty_billed": 50,
-      "amount": 7308.5,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261226-0010": {
       "invoice_id": "INV-20261226-0010",
@@ -1582,19 +1071,6 @@
       "due_date": "2027-02-02",
       "qty_billed": 30,
       "amount": 2858601.3,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
-    "INV-20261226-0011": {
-      "invoice_id": "INV-20261226-0011",
-      "po_number": "PO-20261226-0011",
-      "vendor_id": "V0021",
-      "invoice_date": "2026-12-12",
-      "due_date": "2027-01-11",
-      "qty_billed": 20,
-      "amount": 158939.0,
       "currency": "INR",
       "status": "APPROVED",
       "payment_date": null,
@@ -1613,58 +1089,6 @@
       "payment_date": null,
       "updated_at": "2026-12-26"
     },
-    "INV-20261226-0014": {
-      "invoice_id": "INV-20261226-0014",
-      "po_number": "PO-20261226-0014",
-      "vendor_id": "V0022",
-      "invoice_date": "2026-12-21",
-      "due_date": "2027-02-19",
-      "qty_billed": 27,
-      "amount": 522541.8,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
-    "INV-20261226-0015": {
-      "invoice_id": "INV-20261226-0015",
-      "po_number": "PO-20261226-0015",
-      "vendor_id": "V0003",
-      "invoice_date": "2026-12-23",
-      "due_date": "2027-01-07",
-      "qty_billed": 38,
-      "amount": 269640.78,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
-    "INV-20261226-0016": {
-      "invoice_id": "INV-20261226-0016",
-      "po_number": "PO-20261226-0016",
-      "vendor_id": "V0020",
-      "invoice_date": "2026-12-18",
-      "due_date": "2027-01-02",
-      "qty_billed": 10,
-      "amount": 35173.5,
-      "currency": "INR",
-      "status": "APPROVED",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
-    "INV-20261226-0017": {
-      "invoice_id": "INV-20261226-0017",
-      "po_number": "PO-20261226-0017",
-      "vendor_id": "V0033",
-      "invoice_date": "2026-12-24",
-      "due_date": "2027-01-23",
-      "qty_billed": 6,
-      "amount": 40666.5,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
     "INV-20261226-0019": {
       "invoice_id": "INV-20261226-0019",
       "po_number": "PO-20261226-0019",
@@ -1678,19 +1102,6 @@
       "payment_date": null,
       "updated_at": "2026-12-26"
     },
-    "INV-20261226-0021": {
-      "invoice_id": "INV-20261226-0021",
-      "po_number": "PO-20261226-0021",
-      "vendor_id": "V0035",
-      "invoice_date": "2026-12-24",
-      "due_date": "2027-02-07",
-      "qty_billed": 23,
-      "amount": 6363.87,
-      "currency": "INR",
-      "status": "PENDING_APPROVAL",
-      "payment_date": null,
-      "updated_at": "2026-12-26"
-    },
     "INV-20261226-0023": {
       "invoice_id": "INV-20261226-0023",
       "po_number": "PO-20261226-0023",
@@ -1700,9 +1111,9 @@
       "qty_billed": 40,
       "amount": 12213.2,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261226-0024": {
       "invoice_id": "INV-20261226-0024",
@@ -1739,9 +1150,9 @@
       "qty_billed": 13,
       "amount": 255284.25,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261226-0033": {
       "invoice_id": "INV-20261226-0033",
@@ -1752,9 +1163,9 @@
       "qty_billed": 41,
       "amount": 2306769.88,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261226-0034": {
       "invoice_id": "INV-20261226-0034",
@@ -1778,9 +1189,9 @@
       "qty_billed": 41,
       "amount": 521702.86,
       "currency": "INR",
-      "status": "PENDING_APPROVAL",
+      "status": "APPROVED",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
     },
     "INV-20261226-0040": {
       "invoice_id": "INV-20261226-0040",
@@ -1791,9 +1202,607 @@
       "qty_billed": 13,
       "amount": 99566.74,
       "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261227-0001": {
+      "invoice_id": "INV-20261227-0001",
+      "po_number": "PO-20261227-0001",
+      "vendor_id": "V0017",
+      "invoice_date": "2026-12-27",
+      "due_date": "2027-02-25",
+      "qty_billed": 36,
+      "amount": 108278.28,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261227-0003": {
+      "invoice_id": "INV-20261227-0003",
+      "po_number": "PO-20261227-0003",
+      "vendor_id": "V0008",
+      "invoice_date": "2026-12-10",
+      "due_date": "2027-02-08",
+      "qty_billed": 10,
+      "amount": 2886.6,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0004": {
+      "invoice_id": "INV-20261227-0004",
+      "po_number": "PO-20261227-0004",
+      "vendor_id": "V0012",
+      "invoice_date": "2026-12-26",
+      "due_date": "2027-02-24",
+      "qty_billed": 43,
+      "amount": 5938.3,
+      "currency": "INR",
       "status": "PENDING_APPROVAL",
       "payment_date": null,
-      "updated_at": "2026-12-26"
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0005": {
+      "invoice_id": "INV-20261227-0005",
+      "po_number": "PO-20261227-0005",
+      "vendor_id": "V0007",
+      "invoice_date": "2026-12-20",
+      "due_date": "2027-02-18",
+      "qty_billed": 25,
+      "amount": 299230.25,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0008": {
+      "invoice_id": "INV-20261227-0008",
+      "po_number": "PO-20261227-0008",
+      "vendor_id": "V0040",
+      "invoice_date": "2026-12-12",
+      "due_date": "2027-02-10",
+      "qty_billed": 30,
+      "amount": 4938.3,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0012": {
+      "invoice_id": "INV-20261227-0012",
+      "po_number": "PO-20261227-0012",
+      "vendor_id": "V0011",
+      "invoice_date": "2026-12-20",
+      "due_date": "2027-02-18",
+      "qty_billed": 35,
+      "amount": 658668.85,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261227-0013": {
+      "invoice_id": "INV-20261227-0013",
+      "po_number": "PO-20261227-0013",
+      "vendor_id": "V0023",
+      "invoice_date": "2026-12-20",
+      "due_date": "2027-01-04",
+      "qty_billed": 29,
+      "amount": 2579852.18,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0014": {
+      "invoice_id": "INV-20261227-0014",
+      "po_number": "PO-20261227-0014",
+      "vendor_id": "V0042",
+      "invoice_date": "2026-12-12",
+      "due_date": "2027-01-11",
+      "qty_billed": 48,
+      "amount": 4180252.32,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0016": {
+      "invoice_id": "INV-20261227-0016",
+      "po_number": "PO-20261227-0016",
+      "vendor_id": "V0009",
+      "invoice_date": "2026-12-21",
+      "due_date": "2027-02-04",
+      "qty_billed": 21,
+      "amount": 268358.58,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0018": {
+      "invoice_id": "INV-20261227-0018",
+      "po_number": "PO-20261227-0018",
+      "vendor_id": "V0023",
+      "invoice_date": "2026-12-15",
+      "due_date": "2026-12-30",
+      "qty_billed": 3,
+      "amount": 52688.61,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0019": {
+      "invoice_id": "INV-20261227-0019",
+      "po_number": "PO-20261227-0019",
+      "vendor_id": "V0009",
+      "invoice_date": "2026-12-15",
+      "due_date": "2027-01-29",
+      "qty_billed": 43,
+      "amount": 143743.84,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0021": {
+      "invoice_id": "INV-20261227-0021",
+      "po_number": "PO-20261227-0021",
+      "vendor_id": "V0001",
+      "invoice_date": "2026-12-27",
+      "due_date": "2027-02-10",
+      "qty_billed": 44,
+      "amount": 4570687.44,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261227-0023": {
+      "invoice_id": "INV-20261227-0023",
+      "po_number": "PO-20261227-0023",
+      "vendor_id": "V0029",
+      "invoice_date": "2026-12-27",
+      "due_date": "2027-02-25",
+      "qty_billed": 6,
+      "amount": 21726.33,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261227-0025": {
+      "invoice_id": "INV-20261227-0025",
+      "po_number": "PO-20261227-0025",
+      "vendor_id": "V0010",
+      "invoice_date": "2026-12-23",
+      "due_date": "2027-02-06",
+      "qty_billed": 2,
+      "amount": 280.72,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0027": {
+      "invoice_id": "INV-20261227-0027",
+      "po_number": "PO-20261227-0027",
+      "vendor_id": "V0032",
+      "invoice_date": "2026-12-20",
+      "due_date": "2027-01-04",
+      "qty_billed": 41,
+      "amount": 11960.52,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0028": {
+      "invoice_id": "INV-20261227-0028",
+      "po_number": "PO-20261227-0028",
+      "vendor_id": "V0021",
+      "invoice_date": "2026-12-09",
+      "due_date": "2027-01-08",
+      "qty_billed": 26,
+      "amount": 2564011.32,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261227-0030": {
+      "invoice_id": "INV-20261227-0030",
+      "po_number": "PO-20261227-0030",
+      "vendor_id": "V0041",
+      "invoice_date": "2026-12-13",
+      "due_date": "2026-12-28",
+      "qty_billed": 47,
+      "amount": 850387.45,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0031": {
+      "invoice_id": "INV-20261227-0031",
+      "po_number": "PO-20261227-0031",
+      "vendor_id": "V0025",
+      "invoice_date": "2026-12-14",
+      "due_date": "2026-12-29",
+      "qty_billed": 37,
+      "amount": 2067712.81,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0032": {
+      "invoice_id": "INV-20261227-0032",
+      "po_number": "PO-20261227-0032",
+      "vendor_id": "V0033",
+      "invoice_date": "2026-12-27",
+      "due_date": "2027-01-26",
+      "qty_billed": 39,
+      "amount": 132561.39,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0034": {
+      "invoice_id": "INV-20261227-0034",
+      "po_number": "PO-20261227-0034",
+      "vendor_id": "V0008",
+      "invoice_date": "2026-12-18",
+      "due_date": "2027-02-16",
+      "qty_billed": 39,
+      "amount": 10218.39,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0035": {
+      "invoice_id": "INV-20261227-0035",
+      "po_number": "PO-20261227-0035",
+      "vendor_id": "V0031",
+      "invoice_date": "2026-12-25",
+      "due_date": "2027-02-08",
+      "qty_billed": 12,
+      "amount": 602806.68,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0036": {
+      "invoice_id": "INV-20261227-0036",
+      "po_number": "PO-20261227-0036",
+      "vendor_id": "V0024",
+      "invoice_date": "2026-12-15",
+      "due_date": "2026-12-30",
+      "qty_billed": 26,
+      "amount": 76246.82,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261227-0038": {
+      "invoice_id": "INV-20261227-0038",
+      "po_number": "PO-20261227-0038",
+      "vendor_id": "V0003",
+      "invoice_date": "2026-12-25",
+      "due_date": "2027-01-09",
+      "qty_billed": 25,
+      "amount": 78929.0,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-27"
+    },
+    "INV-20261228-0001": {
+      "invoice_id": "INV-20261228-0001",
+      "po_number": "PO-20261228-0001",
+      "vendor_id": "V0020",
+      "invoice_date": "2026-12-27",
+      "due_date": "2027-01-11",
+      "qty_billed": 6,
+      "amount": 48029.58,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0002": {
+      "invoice_id": "INV-20261228-0002",
+      "po_number": "PO-20261228-0002",
+      "vendor_id": "V0040",
+      "invoice_date": "2026-12-13",
+      "due_date": "2027-02-11",
+      "qty_billed": 11,
+      "amount": 78305.37,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0003": {
+      "invoice_id": "INV-20261228-0003",
+      "po_number": "PO-20261228-0003",
+      "vendor_id": "V0012",
+      "invoice_date": "2026-12-24",
+      "due_date": "2027-02-22",
+      "qty_billed": 47,
+      "amount": 7505.43,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0004": {
+      "invoice_id": "INV-20261228-0004",
+      "po_number": "PO-20261228-0004",
+      "vendor_id": "V0011",
+      "invoice_date": "2026-12-24",
+      "due_date": "2027-02-22",
+      "qty_billed": 22,
+      "amount": 70990.26,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0008": {
+      "invoice_id": "INV-20261228-0008",
+      "po_number": "PO-20261228-0008",
+      "vendor_id": "V0022",
+      "invoice_date": "2026-12-15",
+      "due_date": "2027-02-13",
+      "qty_billed": 19,
+      "amount": 76814.84,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0009": {
+      "invoice_id": "INV-20261228-0009",
+      "po_number": "PO-20261228-0009",
+      "vendor_id": "V0041",
+      "invoice_date": "2026-12-18",
+      "due_date": "2027-01-02",
+      "qty_billed": 23,
+      "amount": 6929.21,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0010": {
+      "invoice_id": "INV-20261228-0010",
+      "po_number": "PO-20261228-0010",
+      "vendor_id": "V0042",
+      "invoice_date": "2026-12-21",
+      "due_date": "2027-01-20",
+      "qty_billed": 42,
+      "amount": 139701.66,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0012": {
+      "invoice_id": "INV-20261228-0012",
+      "po_number": "PO-20261228-0012",
+      "vendor_id": "V0004",
+      "invoice_date": "2026-12-12",
+      "due_date": "2027-01-11",
+      "qty_billed": 28,
+      "amount": 2762667.88,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0013": {
+      "invoice_id": "INV-20261228-0013",
+      "po_number": "PO-20261228-0013",
+      "vendor_id": "V0024",
+      "invoice_date": "2026-12-28",
+      "due_date": "2027-01-12",
+      "qty_billed": 4,
+      "amount": 366000.24,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0015": {
+      "invoice_id": "INV-20261228-0015",
+      "po_number": "PO-20261228-0015",
+      "vendor_id": "V0001",
+      "invoice_date": "2026-12-19",
+      "due_date": "2027-02-02",
+      "qty_billed": 13,
+      "amount": 44977.79,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0016": {
+      "invoice_id": "INV-20261228-0016",
+      "po_number": "PO-20261228-0016",
+      "vendor_id": "V0037",
+      "invoice_date": "2026-12-26",
+      "due_date": "2027-01-10",
+      "qty_billed": 18,
+      "amount": 133874.28,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0017": {
+      "invoice_id": "INV-20261228-0017",
+      "po_number": "PO-20261228-0017",
+      "vendor_id": "V0019",
+      "invoice_date": "2026-12-20",
+      "due_date": "2027-02-03",
+      "qty_billed": 11,
+      "amount": 2812.04,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0019": {
+      "invoice_id": "INV-20261228-0019",
+      "po_number": "PO-20261228-0019",
+      "vendor_id": "V0044",
+      "invoice_date": "2026-12-26",
+      "due_date": "2027-01-10",
+      "qty_billed": 19,
+      "amount": 129132.74,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0022": {
+      "invoice_id": "INV-20261228-0022",
+      "po_number": "PO-20261228-0022",
+      "vendor_id": "V0021",
+      "invoice_date": "2026-12-17",
+      "due_date": "2027-01-16",
+      "qty_billed": 19,
+      "amount": 56594.54,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0024": {
+      "invoice_id": "INV-20261228-0024",
+      "po_number": "PO-20261228-0024",
+      "vendor_id": "V0016",
+      "invoice_date": "2026-12-23",
+      "due_date": "2027-02-21",
+      "qty_billed": 7,
+      "amount": 129265.92,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0025": {
+      "invoice_id": "INV-20261228-0025",
+      "po_number": "PO-20261228-0025",
+      "vendor_id": "V0038",
+      "invoice_date": "2026-12-24",
+      "due_date": "2027-01-08",
+      "qty_billed": 15,
+      "amount": 4167.9,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0026": {
+      "invoice_id": "INV-20261228-0026",
+      "po_number": "PO-20261228-0026",
+      "vendor_id": "V0007",
+      "invoice_date": "2026-12-11",
+      "due_date": "2027-02-09",
+      "qty_billed": 33,
+      "amount": 428695.74,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0027": {
+      "invoice_id": "INV-20261228-0027",
+      "po_number": "PO-20261228-0027",
+      "vendor_id": "V0002",
+      "invoice_date": "2026-12-21",
+      "due_date": "2027-02-19",
+      "qty_billed": 14,
+      "amount": 3617.46,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0028": {
+      "invoice_id": "INV-20261228-0028",
+      "po_number": "PO-20261228-0028",
+      "vendor_id": "V0034",
+      "invoice_date": "2026-12-16",
+      "due_date": "2027-01-15",
+      "qty_billed": 5,
+      "amount": 93565.3,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0031": {
+      "invoice_id": "INV-20261228-0031",
+      "po_number": "PO-20261228-0031",
+      "vendor_id": "V0041",
+      "invoice_date": "2026-12-11",
+      "due_date": "2026-12-26",
+      "qty_billed": 37,
+      "amount": 107035.82,
+      "currency": "INR",
+      "status": "APPROVED",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0033": {
+      "invoice_id": "INV-20261228-0033",
+      "po_number": "PO-20261228-0033",
+      "vendor_id": "V0001",
+      "invoice_date": "2026-12-15",
+      "due_date": "2027-01-29",
+      "qty_billed": 42,
+      "amount": 6386.94,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0036": {
+      "invoice_id": "INV-20261228-0036",
+      "po_number": "PO-20261228-0036",
+      "vendor_id": "V0023",
+      "invoice_date": "2026-12-09",
+      "due_date": "2026-12-24",
+      "qty_billed": 15,
+      "amount": 218415.61,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
+    },
+    "INV-20261228-0040": {
+      "invoice_id": "INV-20261228-0040",
+      "po_number": "PO-20261228-0040",
+      "vendor_id": "V0041",
+      "invoice_date": "2026-12-28",
+      "due_date": "2027-01-12",
+      "qty_billed": 38,
+      "amount": 2286215.66,
+      "currency": "INR",
+      "status": "PENDING_APPROVAL",
+      "payment_date": null,
+      "updated_at": "2026-12-28"
     }
   }
 }
