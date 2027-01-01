@@ -1,0 +1,134 @@
+{
+  "run_date": "2027-01-02",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 48,
+    "purchase_orders": 41,
+    "grn": 36,
+    "invoices": 68,
+    "invoice_status_updates": 38
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0011",
+      "field": "city",
+      "old": "Unnao",
+      "new": "Jalgaon"
+    },
+    {
+      "vendor_id": "V0002",
+      "field": "email",
+      "old": "accounts@butalaenterprises.example",
+      "new": "billing@butalaenterprises.example"
+    },
+    {
+      "vendor_id": "V0047",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Dash Traders Pvt Ltd"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20270102-0010",
+      "ordered": 25,
+      "received": 24
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20270102-0018",
+      "ordered": 28,
+      "received": 24
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20270102-0030",
+      "po_amount": 152568.0,
+      "invoice_amount": 175597.07
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20270102-0040",
+      "ordered": 20,
+      "received": 18
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0036"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0010"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0024"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20270102-0028"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20270102-0030"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20270102-0040"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20270102-0027"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20270102-0026"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20270102-0036"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261227-0036"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20270102-0014"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20270102-0011"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20270102-0024"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261231-0034"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261231-0039"
+    }
+  ]
+}
