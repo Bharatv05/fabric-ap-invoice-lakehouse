@@ -1,0 +1,126 @@
+{
+  "run_date": "2026-12-30",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 45,
+    "purchase_orders": 41,
+    "grn": 32,
+    "invoices": 62,
+    "invoice_status_updates": 35
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0041",
+      "field": "email",
+      "old": "accounts@parsasupplies.example",
+      "new": "finance@parsasupplies.example"
+    },
+    {
+      "vendor_id": "V0034",
+      "field": "city",
+      "old": "Hindupur",
+      "new": "Belgaum"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261230-0028",
+      "po_amount": 456047.78,
+      "invoice_amount": 515478.24
+    },
+    {
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261230-0030"
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261230-0038",
+      "ordered": 37,
+      "received": 26
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261230-0039",
+      "ordered": 5,
+      "received": 4
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0028"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0003"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0026"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261230-0008"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261230-0014"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261230-0002"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261230-0036"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261230-0001"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261230-0004"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261230-0039"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261225-0025"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261229-0028"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261230-0019"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261230-0017"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261226-0004"
+    }
+  ]
+}

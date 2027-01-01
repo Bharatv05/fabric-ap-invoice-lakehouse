@@ -1,0 +1,120 @@
+{
+  "run_date": "2026-12-31",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 45,
+    "purchase_orders": 41,
+    "grn": 31,
+    "invoices": 64,
+    "invoice_status_updates": 39
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0029",
+      "field": "payment_terms_days",
+      "old": 60,
+      "new": 15
+    },
+    {
+      "vendor_id": "V0042",
+      "field": "city",
+      "old": "Bareilly",
+      "new": "Tumkur"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261231-0015",
+      "po_amount": 109967.22,
+      "invoice_amount": 132270.01
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261231-0022",
+      "ordered": 18,
+      "received": 16
+    },
+    {
+      "type": "invoice_without_grn",
+      "po_number": "PO-20261231-0036"
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0028"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0014"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0023"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261231-0037"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261231-0032"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261231-0021"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261231-0019"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261231-0039"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261231-0001"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261223-0270"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261223-0201"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261228-0002"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261231-0003"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261231-0009"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261230-0002"
+    }
+  ]
+}

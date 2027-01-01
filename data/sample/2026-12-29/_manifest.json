@@ -1,0 +1,146 @@
+{
+  "run_date": "2026-12-29",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 45,
+    "purchase_orders": 41,
+    "grn": 34,
+    "invoices": 63,
+    "invoice_status_updates": 36
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0010",
+      "field": "payment_terms_days",
+      "old": 45,
+      "new": 60
+    },
+    {
+      "vendor_id": "V0005",
+      "field": "email",
+      "old": "accounts@chawlaenterprises.example",
+      "new": "billing@chawlaenterprises.example"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261229-0003",
+      "ordered": 3,
+      "received": 2
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261229-0013",
+      "po_amount": 607739.8,
+      "invoice_amount": 657775.78
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261229-0016",
+      "ordered": 40,
+      "received": 32
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261229-0021",
+      "po_amount": 799328.16,
+      "invoice_amount": 848608.41
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261229-0032",
+      "ordered": 21,
+      "received": 20
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20261229-0035",
+      "po_amount": 3449383.5,
+      "invoice_amount": 3631772.41
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20261229-0040",
+      "ordered": 17,
+      "received": 12
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0036"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0035"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0014"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20261229-0002"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20261229-0030"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20261229-0033"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20261229-0003"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20261229-0036"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20261229-0017"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261228-0027"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20261229-0014"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261229-0004"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20261228-0002"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261227-0004"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20261229-0013"
+    }
+  ]
+}

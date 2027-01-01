@@ -1,0 +1,144 @@
+{
+  "run_date": "2027-01-01",
+  "first_run": false,
+  "row_counts": {
+    "vendors": 47,
+    "purchase_orders": 41,
+    "grn": 34,
+    "invoices": 62,
+    "invoice_status_updates": 31
+  },
+  "vendor_changes": [
+    {
+      "vendor_id": "V0032",
+      "field": "payment_terms_days",
+      "old": 15,
+      "new": 30
+    },
+    {
+      "vendor_id": "V0040",
+      "field": "city",
+      "old": "Ghaziabad",
+      "new": "Hyderabad"
+    },
+    {
+      "vendor_id": "V0045",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Magar Supplies Pvt Ltd"
+    },
+    {
+      "vendor_id": "V0046",
+      "field": "NEW_VENDOR",
+      "old": null,
+      "new": "Rout Supplies Pvt Ltd"
+    }
+  ],
+  "business_exceptions": [
+    {
+      "type": "invoice_without_grn",
+      "po_number": "PO-20270101-0002"
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20270101-0006",
+      "ordered": 24,
+      "received": 18
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20270101-0025",
+      "po_amount": 502781.1,
+      "invoice_amount": 563007.71
+    },
+    {
+      "type": "short_delivery",
+      "po_number": "PO-20270101-0033",
+      "ordered": 29,
+      "received": 25
+    },
+    {
+      "type": "price_variance",
+      "po_number": "PO-20270101-0034",
+      "po_amount": 336769.68,
+      "invoice_amount": 384565.25
+    }
+  ],
+  "data_quality_issues": [
+    {
+      "file": "vendors",
+      "issue": "duplicate_row",
+      "key": "V0038"
+    },
+    {
+      "file": "vendors",
+      "issue": "missing_gstin",
+      "key": "V0022"
+    },
+    {
+      "file": "vendors",
+      "issue": "bad_gstin",
+      "key": "V0026"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "duplicate_row",
+      "key": "PO-20270101-0013"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "missing_vendor_id",
+      "key": "PO-20270101-0007"
+    },
+    {
+      "file": "purchase_orders",
+      "issue": "zero_quantity",
+      "key": "PO-20270101-0023"
+    },
+    {
+      "file": "grn",
+      "issue": "duplicate_row",
+      "key": "GRN-20270101-0003"
+    },
+    {
+      "file": "grn",
+      "issue": "orphan_po_number",
+      "key": "GRN-20270101-0019"
+    },
+    {
+      "file": "grn",
+      "issue": "missing_qty_received",
+      "key": "GRN-20270101-0032"
+    },
+    {
+      "file": "invoices",
+      "issue": "duplicate_row",
+      "key": "INV-20261230-0040"
+    },
+    {
+      "file": "invoices",
+      "issue": "bad_invoice_date",
+      "key": "INV-20270101-0014"
+    },
+    {
+      "file": "invoices",
+      "issue": "missing_due_date",
+      "key": "INV-20261225-0016"
+    },
+    {
+      "file": "invoices",
+      "issue": "due_before_invoice",
+      "key": "INV-20270101-0040"
+    },
+    {
+      "file": "invoices",
+      "issue": "orphan_po_number",
+      "key": "INV-20261230-0009"
+    },
+    {
+      "file": "invoices",
+      "issue": "negative_amount",
+      "key": "INV-20270101-0003"
+    }
+  ]
+}
